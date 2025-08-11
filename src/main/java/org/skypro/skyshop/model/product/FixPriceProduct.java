@@ -12,7 +12,6 @@ public class FixPriceProduct extends Product {
 
     }
 
-
     @Override
     public double getProductCost() {
         return FIXED_PRICE;

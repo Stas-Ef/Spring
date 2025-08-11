@@ -28,7 +28,6 @@ public class SearchService {
 
                     } else if (searchPattern instanceof Product) {
                         name = searchPattern.getproductName();
-
                     }
                     return name != null && name.toString().toLowerCase().contains(lowerPattern);
                 })

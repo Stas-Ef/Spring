@@ -22,5 +22,4 @@ public class SearchController {
     public Collection<SearchResult> search(@RequestParam String pattern) {
         return searchService.search(pattern);
     }
-
 }

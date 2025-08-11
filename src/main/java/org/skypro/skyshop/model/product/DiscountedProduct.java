@@ -5,11 +5,9 @@ import org.skypro.skyshop.model.Exception.NameIsBlankException;
 
 import java.util.UUID;
 
-
 public class DiscountedProduct extends Product {
     private int basicCoast;
     private int discount;
-
 
     public DiscountedProduct(UUID id, String productName, int basicCoast, int discount) throws DiscountPriceException, IllegalArgumentException, NameIsBlankException {
 
@@ -22,16 +20,12 @@ public class DiscountedProduct extends Product {
             throw new DiscountPriceException("Введена неверная скидка продукта " + productName + " Введенная скидка " + discount);
         }
         this.discount = discount;
-
-
     }
 
     @Override
     public double getProductCost() {
         return basicCoast * (1 - discount / 100.0);
     }
-
-
 
     @Override
     public String toString() {

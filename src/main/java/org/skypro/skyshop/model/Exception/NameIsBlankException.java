@@ -17,5 +17,6 @@ public class NameIsBlankException extends Exception {
     public NameIsBlankException(Throwable t) {
         super(t);
     }
+
 }
 

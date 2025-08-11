@@ -7,7 +7,6 @@ import java.util.UUID;
 public class SimpleProduct extends Product {
     private int productCoast;
 
-
     public SimpleProduct(UUID id, String productName, int productCoast) throws IllegalArgumentException, NameIsBlankException {
         super(id, productName);
         if (productCoast < 1) {

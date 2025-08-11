@@ -22,7 +22,6 @@ public class ShopController {
         this.storageService = storageService;
     }
 
-
     @GetMapping("/products")
     public Collection<Product> getAllProducts() {
         return storageService.getAllProducts();

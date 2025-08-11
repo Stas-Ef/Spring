@@ -16,4 +16,5 @@ public class DiscountPriceException extends Exception {
     public DiscountPriceException(Throwable t) {
         super(t);
     }
+
 }

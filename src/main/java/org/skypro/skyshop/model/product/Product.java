@@ -24,8 +24,6 @@ public abstract class Product implements Searchable {
         }
         this.productName = productName;
         this.id = id;
-
-
     }
 
     @Override

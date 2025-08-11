@@ -41,7 +41,6 @@ public class StorageService {
     private void initializeTestData() {
 
         try {
-
             SimpleProduct Apple = new SimpleProduct(UUID.randomUUID(), "Яблоки", 1);
             SimpleProduct Banana = new SimpleProduct(UUID.randomUUID(), "Бананы", 10);
             FixPriceProduct Onion = new FixPriceProduct(UUID.randomUUID(), "Лук");

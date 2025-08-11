@@ -17,5 +17,6 @@ public class BestResultNotFound extends Exception {
     public BestResultNotFound(Throwable t) {
         super(t);
     }
+
 }
 

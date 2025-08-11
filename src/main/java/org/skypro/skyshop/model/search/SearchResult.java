@@ -24,6 +24,7 @@ public final class SearchResult {
         return name;
     }
 
+
     public String getContentType() {
         return contentType;
     }
