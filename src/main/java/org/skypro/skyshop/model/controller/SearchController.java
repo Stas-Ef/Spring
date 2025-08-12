@@ -14,6 +14,7 @@ import java.util.Collection;
 public class SearchController {
     private final SearchService searchService;
 
+
     public SearchController(SearchService searchService) {
         this.searchService = searchService;
     }

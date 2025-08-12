@@ -18,5 +18,6 @@ public class NameIsBlankException extends Exception {
         super(t);
     }
 
+
 }
 

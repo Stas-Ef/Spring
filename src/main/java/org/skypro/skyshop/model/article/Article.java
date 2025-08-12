@@ -11,6 +11,7 @@ final public class Article implements Searchable {
     String text;
     private final UUID id;
 
+
     public Article(UUID id, String name, String text) {
         this.name = name;
         this.text = text;

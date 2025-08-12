@@ -16,6 +16,7 @@ public class SimpleProduct extends Product {
     }
 
 
+
     @Override
     public double getProductCost() {
         return productCoast;

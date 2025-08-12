@@ -20,6 +20,7 @@ public class SearchService {
     public Collection<SearchResult> search(String pattern) {
         String lowerPattern = pattern.toLowerCase();
 
+
         return storageService.getAllSearchables().stream()
                 .filter(searchPattern -> {
                     String name = null;

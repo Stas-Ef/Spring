@@ -22,6 +22,7 @@ public class DiscountedProduct extends Product {
         this.discount = discount;
     }
 
+
     @Override
     public double getProductCost() {
         return basicCoast * (1 - discount / 100.0);

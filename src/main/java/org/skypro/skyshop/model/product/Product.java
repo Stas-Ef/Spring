@@ -31,6 +31,7 @@ public abstract class Product implements Searchable {
         return id;
     }
 
+
     public abstract double getProductCost();
 
     public String getproductName() {
